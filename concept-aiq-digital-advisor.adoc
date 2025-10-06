@@ -1,0 +1,43 @@
+---
+sidebar: sidebar 
+permalink: concept-aiq-digital-advisor.html 
+keywords: concepts, active iq digital advisor, ontap 
+summary: O consultor digital permite que você otimize as operações, a segurança e o desempenho dos seus clusters ONTAP . 
+---
+= Otimize clusters usando o NetApp Digital Advisor
+:hardbreaks:
+:allow-uri-read: 
+:nofooter: 
+:icons: font
+:linkattrs: 
+:imagesdir: ./media/
+
+
+[role="lead"]
+O NetApp Digital Advisor permite que você otimize as operações, a segurança e o desempenho dos seus clusters ONTAP .
+
+
+
+== Características
+
+Você pode visualizar o status geral do seu sistema de armazenamento, informações de alto nível sobre o funcionamento do sistema, inventário, planejamento, atualizações e insights valiosos em nível de lista de observação usando o Digital Advisor.
+
+* Analise e otimize a saúde dos seus sistemas de armazenamento
+* Obtenha insights sobre todos os riscos aos seus sistemas de armazenamento e as ações para mitigar os riscos
+* Analise o desempenho dos seus dispositivos de armazenamento visualizando o formato gráfico dos dados de desempenho
+* Obtenha detalhes sobre sistemas que excederam 90% da capacidade ou estão próximos de 90% da capacidade
+* Obtenha informações sobre hardware e software que expiraram ou estão próximos da expiração nos próximos 6 meses
+* Atualize o software do seu sistema de armazenamento e atualize o firmware ONTAP usando o Ansible
+
+
+
+
+== Sistemas ONTAP suportados
+
+O Digital Advisor fornece informações para todos os sistemas ONTAP locais e sistemas Cloud Volumes ONTAP associados à sua conta NetApp Support Site (NSS).
+
+
+
+== Mais informações
+
+https://docs.netapp.com/us-en/active-iq/digital-advisor-integration-with-bluexp.html["Documentação do Digital Advisor"^]

@@ -1,0 +1,242 @@
+---
+sidebar: sidebar 
+permalink: whats-new.html 
+keywords: 'what"s new, features, new, release notes, bugs, limitations, known issues, enhancements, fixes, on-prem' 
+summary: Saiba o que há de novo no gerenciamento de cluster ONTAP local no BlueXP. 
+---
+= Novidades sobre clusters ONTAP locais no NetApp Console
+:hardbreaks:
+:allow-uri-read: 
+:nofooter: 
+:icons: font
+:linkattrs: 
+:imagesdir: ./media/
+
+
+[role="lead"]
+Saiba o que há de novo no gerenciamento de cluster ONTAP local no NetApp Console.
+
+
+
+== 06 de outubro de 2025
+
+
+
+=== BlueXP agora é NetApp Console
+
+O NetApp Console, criado com base na base aprimorada e reestruturada do BlueXP , fornece gerenciamento centralizado do armazenamento NetApp e do NetApp Data Services em ambientes locais e na nuvem em nível empresarial, fornecendo insights em tempo real, fluxos de trabalho mais rápidos e administração simplificada, de forma altamente segura e compatível.
+
+Para obter detalhes sobre o que mudou, consulte olink:https://docs.netapp.com/us-en/console-relnotes/index.html["Notas de versão do NetApp Console"] .
+
+
+
+== 12 de maio de 2025
+
+
+
+=== Função de acesso BlueXP necessária
+
+Agora você precisa de uma das seguintes funções de acesso para visualizar, descobrir ou gerenciar clusters ONTAP locais: administrador da organização, administrador de pasta ou projeto, administrador de armazenamento ou especialista em integridade do sistema. link:https://docs.netapp.com/us-en/console-setup-admin/reference-iam-predefined-roles.html["Saiba mais sobre funções de acesso."^]
+
+
+
+== 26 de novembro de 2024
+
+
+
+=== Suporte para sistemas ASA r2 com modo privado
+
+Agora você pode descobrir sistemas NetApp ASA r2 ao usar o BlueXP no modo privado.  Este suporte está disponível a partir da versão 3.9.46 do modo privado do BlueXP.
+
+* https://docs.netapp.com/us-en/asa-r2/index.html["Saiba mais sobre os sistemas ASA r2"^]
+* https://docs.netapp.com/us-en/console-setup-admin/concept-modes.html["Saiba mais sobre os modos de implantação do BlueXP"^]
+
+
+
+
+== 7 de outubro de 2024
+
+
+
+=== Suporte para sistemas ASA r2
+
+Agora você pode descobrir sistemas NetApp ASA r2 no BlueXP ao usar o BlueXP no modo padrão ou no modo restrito.  Depois de descobrir um sistema NetApp ASA r2 e abrir o ambiente de trabalho, você será levado diretamente ao Gerenciador do Sistema.
+
+Nenhuma outra opção de gerenciamento está disponível com os sistemas ASA r2.  Você não pode usar a visualização Padrão e não pode habilitar os serviços BlueXP .
+
+A descoberta de sistemas ASA r2 não é suportada ao usar o BlueXP no modo privado.
+
+* https://docs.netapp.com/us-en/asa-r2/index.html["Saiba mais sobre os sistemas ASA r2"^]
+* https://docs.netapp.com/us-en/console-setup-admin/concept-modes.html["Saiba mais sobre os modos de implantação do BlueXP"^]
+
+
+
+
+== 22 de abril de 2024
+
+
+
+=== Modelos de volume não são mais suportados
+
+Não é mais possível criar um volume a partir de um modelo.  Esta ação foi associada ao serviço de correção BlueXP , que não está mais disponível.
+
+
+
+== 30 Julho 2023
+
+
+
+=== Criar volumes FlexGroup
+
+Se você estiver gerenciando um cluster com um conector, agora poderá criar volumes FlexGroup usando a API BlueXP .
+
+* https://docs.netapp.com/us-en/bluexp-automation/cm/wf_onprem_flexgroup_ontap_create_vol.html["Aprenda a criar um volume FlexGroup"^]
+* https://docs.netapp.com/us-en/ontap/flexgroup/definition-concept.html["Aprenda o que é um volume FlexGroup"^]
+
+
+
+
+== 2 Julho 2023
+
+
+
+=== Descoberta de clusters da minha propriedade
+
+Agora você pode descobrir clusters ONTAP locais em *Canvas > Meu patrimônio* selecionando um cluster que o BlueXP pré-descobriu com base nos clusters ONTAP associados ao endereço de e-mail do seu login no BlueXP .
+
+https://docs.netapp.com/us-en/storage-management-ontap-onprem/task-discovering-ontap.html#add-a-pre-discovered-cluster["Aprenda como descobrir clusters na página Minha propriedade"] .
+
+
+
+== 4 de maio de 2023
+
+
+
+=== Habilitar BlueXP backup and recovery
+
+A partir do ONTAP 9.13.1, você pode usar o Gerenciador do Sistema (visualização avançada) para habilitar o BlueXP backup and recovery se tiver descoberto o cluster usando um Conector.link:https://docs.netapp.com/us-en/ontap/task_cloud_backup_data_using_cbs.html["Saiba mais sobre como habilitar o BlueXP backup and recovery"^]
+
+
+
+=== Atualizar a imagem da versão do ONTAP e o firmware do hardware
+
+A partir do ONTAP 9.10.1, você pode usar o Gerenciador de Sistema (visualização avançada) para atualizar a imagem da versão do ONTAP e o firmware do hardware.  Você pode optar por receber atualizações automáticas para se manter atualizado ou pode fazer atualizações manuais na sua máquina local ou em um servidor que pode ser acessado usando o BlueXP.link:https://docs.netapp.com/us-en/ontap/task_admin_update_firmware.html#prepare-for-firmware-update["Saiba mais sobre como atualizar o ONTAP e o firmware"^]
+
+
+NOTE: Se você _não_ tiver um Conector, não poderá fazer atualizações a partir da sua máquina local, apenas de um servidor que pode ser acessado usando o BlueXP.
+
+
+
+== 3 de abril de 2023
+
+
+
+=== Opção de descoberta única no console BlueXP
+
+Ao descobrir um cluster ONTAP local no console BlueXP , você verá uma única opção:
+
+image:https://raw.githubusercontent.com/NetAppDocs/storage-management-ontap-onprem/main/media/screenshot-discover-on-prem-ontap.png["Uma captura de tela que mostra a opção Discover on-premises ONTAP disponível ao criar um ambiente de trabalho"]
+
+Anteriormente, havia fluxos separados para descoberta direta e para descoberta com um Conector.  Ambas as opções ainda estão disponíveis, mas mescladas em um único fluxo.
+
+Quando você inicia o processo de descoberta, o BlueXP descobre o cluster da seguinte maneira:
+
+* Se você tiver um conector ativo que tenha uma conexão com seu cluster ONTAP , o BlueXP usará esse conector para descobrir e gerenciar o cluster.
+* Se você não tiver um conector ou se o seu conector não tiver uma conexão com o cluster ONTAP , o BlueXP usará automaticamente a opção de descoberta e gerenciamento direto.
+
+
+https://docs.netapp.com/us-en/storage-management-ontap-onprem/task-discovering-ontap.html["Saiba mais sobre as opções de descoberta e gerenciamento"] .
+
+
+
+== 1 de janeiro de 2023
+
+
+
+=== Salvar credenciais ONTAP
+
+Ao abrir um ambiente de trabalho ONTAP local que foi descoberto diretamente sem usar um Conector, agora você tem a opção de salvar suas credenciais de cluster ONTAP para que não precise inseri-las sempre que abrir o ambiente de trabalho.
+
+https://docs.netapp.com/us-en/storage-management-ontap-onprem/task-manage-ontap-direct.html["Saiba mais sobre esta opção."]
+
+
+
+== 4 de dezembro de 2022
+
+
+
+=== Nova maneira de descobrir clusters ONTAP locais
+
+Agora você pode descobrir diretamente seus clusters ONTAP locais sem usar um conector.  Esta opção habilita o gerenciamento de cluster somente pelo Gerenciador do Sistema.  Não é possível habilitar nenhum serviço de dados BlueXP neste tipo de ambiente de trabalho.
+
+https://docs.netapp.com/us-en/storage-management-ontap-onprem/task-discovering-ontap.html["Saiba mais sobre esta opção de descoberta e gerenciamento"] .
+
+
+
+=== Volumes FlexGroup
+
+Para clusters ONTAP locais descobertos por meio de um Conector, a exibição Padrão no BlueXP agora mostra os volumes FlexGroup que foram criados por meio do System Manager ou da CLI do ONTAP .  Você também pode gerenciar esses volumes clonando-os, editando suas configurações, excluindo-os e muito mais.
+
+image:https://raw.githubusercontent.com/NetAppDocs/storage-management-ontap-onprem/main/media/screenshot-flexgroup-volumes.png["Uma captura de tela que mostra um volume FlexGroup na página Volumes de um cluster ONTAP local."]
+
+O BlueXP não suporta a criação de volumes FlexGroup .  Você precisará continuar usando o System Manager ou a CLI para criar volumes FlexGroup .
+
+
+
+== 18 de setembro de 2022
+
+
+
+=== Nova página de visão geral
+
+Introduzimos uma nova página Visão geral para fornecer detalhes importantes sobre um cluster ONTAP local.  Por exemplo, agora você pode visualizar detalhes como eficiência de armazenamento, distribuição de capacidade e informações do sistema.
+
+Você também pode visualizar detalhes sobre a integração com outros serviços BlueXP que permitem a hierarquização de dados, replicação de dados e backups.
+
+image:https://raw.githubusercontent.com/NetAppDocs/storage-management-ontap-onprem/main/media/screenshot-overview.png["Uma captura de tela que mostra a página Visão geral de um cluster ONTAP local."]
+
+
+
+=== Página de volumes redesenhada
+
+Redesenhamos a página Volumes para fornecer um resumo dos volumes em um cluster.  O resumo mostra o número total de volumes, a quantidade de capacidade provisionada, capacidade usada e reservada e a quantidade de dados em camadas.
+
+image:https://raw.githubusercontent.com/NetAppDocs/storage-management-ontap-onprem/main/media/screenshot-volumes.png["Uma captura de tela que mostra a página Volumes de um cluster ONTAP local."]
+
+
+
+== 7 de junho de 2022
+
+
+
+=== Nova Visualização Avançada
+
+Se precisar executar o gerenciamento avançado de um cluster ONTAP local, você poderá fazer isso usando o ONTAP System Manager, que é uma interface de gerenciamento fornecida com um sistema ONTAP .  Incluímos a interface do System Manager diretamente dentro do Cloud Manager para que você não precise sair do Cloud Manager para gerenciamento avançado.
+
+Esta Visualização Avançada está disponível como uma Visualização prévia com clusters ONTAP locais executando 9.10.0 ou posterior. Planejamos refinar essa experiência e adicionar melhorias em versões futuras. Envie-nos seu feedback usando o chat do produto.
+
+* link:task-manage-ontap-direct.html["Aprenda a gerenciar clusters descobertos diretamente"]
+* link:task-manage-ontap-connector.html["Aprenda a gerenciar clusters descobertos com um conector"]
+
+
+
+
+== 27 de fevereiro de 2022
+
+
+
+=== Uma aba "On-Premises ONTAP" está disponível na Carteira Digital
+
+Agora você pode visualizar um inventário dos seus clusters ONTAP locais, juntamente com as datas de expiração dos contratos de hardware e serviço. Detalhes adicionais sobre os clusters também estão disponíveis.
+
+https://docs.netapp.com/us-en/storage-management-ontap-onprem/task-view-cluster-info.html["Aprenda a visualizar essas informações importantes do cluster local"] . Você precisará ter uma conta do NetApp Support Site (NSS) para os clusters, e as credenciais do NSS precisarão ser anexadas à sua conta do Cloud Manager.
+
+
+
+== 11 de janeiro de 2022
+
+
+
+=== As tags que você adiciona aos volumes em clusters ONTAP locais podem ser usadas com o serviço de marcação
+
+As tags que você adiciona a um volume agora são associadas ao recurso de marcação do serviço Modelos de Aplicativo, o que pode ajudar você a organizar e simplificar o gerenciamento dos seus recursos.

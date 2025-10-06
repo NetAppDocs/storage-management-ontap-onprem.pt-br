@@ -1,0 +1,68 @@
+---
+sidebar: sidebar 
+permalink: reference-limitations.html 
+keywords: limitations, system manager, unsupported features, on-premises ONTAP in NetApp Console 
+summary: Limitações conhecidas identificam plataformas, dispositivos ou funções que não são suportados por esta versão do produto ou que não interoperam corretamente com ele. Revise essas limitações cuidadosamente. 
+---
+= Limitações conhecidas do gerenciamento de clusters ONTAP locais no NetApp Console
+:hardbreaks:
+:allow-uri-read: 
+:nofooter: 
+:icons: font
+:linkattrs: 
+:imagesdir: ./media/
+
+
+[role="lead"]
+Limitações conhecidas identificam plataformas, dispositivos ou funções que não são suportados por esta versão do produto ou que não interoperam corretamente com ele. Revise essas limitações cuidadosamente.
+
+
+
+== Limitações relacionadas aos sistemas ASA r2
+
+Após descobrir um sistema NetApp ASA r2, você será direcionado ao Gerenciador do Sistema.
+
+Nenhuma outra opção de gerenciamento está disponível com os sistemas ASA r2.  Você não pode usar a exibição Padrão e não pode habilitar os serviços de dados do NetApp .
+
+https://docs.netapp.com/us-en/asa-r2/index.html["Saiba mais sobre os sistemas ASA r2"^]
+
+
+
+== Clusters não suportados
+
+Clusters ONTAP locais configurados com autenticação SAML não são suportados pelo Console.
+
+
+
+== Limitações do Gerenciador de Sistemas
+
+Os seguintes recursos do System Manager não são suportados pelo Console:
+
+* Configuração do cluster
++
+Depois de definir o endereço IP de gerenciamento e configurar a senha do administrador em um cluster ONTAP local, você pode descobrir o cluster no Console.
+
+* Controle de acesso baseado em função (somente agente de console)
++
+O controle de acesso baseado em função do System Manager não é suportado ao descobrir e gerenciar um cluster ONTAP local usando um agente do Console.  Você será solicitado a inserir suas credenciais de administrador durante o processo de descoberta.  Essas credenciais são usadas para todas as ações tomadas pelo Gerenciador do Sistema.
+
++
+Com a opção de descoberta direta, você será solicitado a efetuar login com suas credenciais do ONTAP sempre que abrir o sistema no Console.
+
+* Ativação do NetApp Backup and Recovery
++
+A versão do cluster deve ser 9.13.1 para habilitar o Backup e a Recuperação do Gerenciador do Sistema.
+
++
+Se você _não_ descobriu um cluster usando um agente do Console, não poderá usar o Gerenciador do Sistema (visualização avançada) para habilitar o Backup e a Recuperação.  No entanto, você pode habilitar o Backup e a Recuperação em um cluster local diretamente do Console. https://docs.netapp.com/us-en/bluexp-backup-recovery/concept-ontap-backup-to-cloud.html["Aprenda como começar"^]
+
+* Atualizações sob demanda
++
+Atualizações sob demanda de firmware e software não estarão disponíveis se a versão do cluster for ONTAP 9.9.1 ou anterior.
+
++
+Se você _não_ tiver um agente do Console, não poderá fazer atualizações da sua máquina local, apenas de um servidor que pode ser acessado usando o Console.
+
+* Pesquisa global
+* Configurações da interface do usuário
+

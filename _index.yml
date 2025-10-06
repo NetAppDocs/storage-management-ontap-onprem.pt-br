@@ -1,0 +1,31 @@
+---
+indexpage:
+  title: Gerenciamento de cluster ONTAP local usando o NetApp Console
+  summary: Gerencie seus sistemas NetApp AFF e FAS no NetApp Console para provisionar
+    armazenamento, replicar dados e configurar serviços de dados críticos baseados
+    em nuvem.
+  keywords: bluexp, netapp console, ontap, discover onprem
+  lead: Gerencie seus sistemas NetApp AFF e FAS no NetApp Console para provisionar
+    armazenamento, replicar dados e configurar serviços de dados críticos baseados
+    em nuvem.
+  tiles:
+  - title: Começar
+    links:
+    - title: Saiba mais sobre o gerenciamento de cluster ONTAP no local
+      url: concept-onprem-ontap.html
+    - title: Descubra os clusters ONTAP
+      url: task-discovering-ontap.html
+  - title: Gerenciar clusters ONTAP locais no NetApp Console
+    links:
+    - title: Gerenciar clusters descobertos diretamente
+      url: task-manage-ontap-direct.html
+    - title: Gerenciar clusters descobertos com um agente do Console
+      url: task-manage-ontap-connector.html
+  - title: Blogs e comunidade
+    links:
+    - title: Console NetApp
+      url: https://www.netapp.com/console
+    - title: Serviços de dados NetApp
+      url: https://www.netapp.com/data-services/
+    - title: Comunidade NetApp
+      url: https://community.netapp.com/

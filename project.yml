@@ -1,0 +1,50 @@
+---
+settings:
+  name: On-premises ONTAP clusters
+  platform: cloud
+  internal:
+    pdf_enabled: true
+  prod:
+    pdf_enabled: true
+    harmony_enabled: false
+  rss_page: whats-new.html
+  langs: pt-br,us-en,de-de,es-es,fr-fr,it-it,ja-jp,ko-kr,zh-cn,zh-tw
+sidebar:
+  entries:
+  - title: Clusters ONTAP locais no NetApp Console
+    url: "/index.html"
+  - title: Notas de lançamento
+    entries:
+    - title: O que há de novo
+      url: "/whats-new.html"
+    - title: Limitações conhecidas
+      url: "/reference-limitations.html"
+  - title: Começar
+    entries:
+    - title: Saiba mais sobre o gerenciamento de cluster ONTAP local
+      url: "/concept-onprem-ontap.html"
+    - title: Descubra clusters ONTAP locais
+      url: "/task-discovering-ontap.html"
+  - title: Gerenciar clusters ONTAP locais
+    entries:
+    - title: Gerenciar clusters descobertos diretamente
+      url: "/task-manage-ontap-direct.html"
+    - title: Gerenciar clusters descobertos com um agente de console
+      url: "/task-manage-ontap-connector.html"
+    - title: Ver informações do cluster e detalhes do contrato
+      url: "/task-view-cluster-info.html"
+    - title: Otimize clusters usando o NetApp Digital Advisor
+      url: "/concept-aiq-digital-advisor.html"
+    - title: Remover um sistema ONTAP local
+      url: "/task-remove-on-prem.html"
+  - title: Conhecimento e suporte
+    entries:
+    - title: Registre-se para obter suporte
+      url: "/task-support-registration.html"
+    - title: Obter ajuda
+      url: "/task-get-help.html"
+  - title: Avisos legais
+    url: "/legal-notices.html"
+product-family:
+  name: Storage management
+  repo: storage-management-family

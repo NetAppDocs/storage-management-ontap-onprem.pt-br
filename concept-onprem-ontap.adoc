@@ -1,0 +1,51 @@
+---
+sidebar: sidebar 
+permalink: concept-onprem-ontap.html 
+keywords: ontap, cluster, discover, manage, discovering, fas, aff, discover onprem, discover aff cluster, discover cluster, add cluster, active iq, digital wallet, subscriptios, licenses, bluexp 
+summary: Você pode gerenciar os clusters ONTAP em execução nos controladores AFF/ FAS e o ONTAP Select no NetApp Console.  Adicionar sistemas ONTAP locais ao NetApp Console permite que você gerencie todos os seus ativos de armazenamento e dados a partir de uma única interface. 
+---
+= Saiba mais sobre o gerenciamento de cluster ONTAP local no NetApp Console
+:hardbreaks:
+:allow-uri-read: 
+:nofooter: 
+:icons: font
+:linkattrs: 
+:imagesdir: ./media/
+
+
+[role="lead"]
+Você pode gerenciar os clusters ONTAP em execução nos controladores AFF/ FAS e o ONTAP Select no NetApp Console.  Adicionar sistemas ONTAP locais ao Console permite que você gerencie centralmente todos os seus ativos de armazenamento e dados.
+
+
+
+== Console NetApp
+
+O NetApp Console fornece gerenciamento centralizado de serviços de armazenamento e dados da NetApp em ambientes locais e na nuvem em nível empresarial. O Console é necessário para acessar e usar os serviços de dados do NetApp . Como uma interface de gerenciamento, ele permite que você gerencie muitos recursos de armazenamento a partir de uma única interface. Os administradores do console podem controlar o acesso ao armazenamento e aos serviços de todos os sistemas da empresa.
+
+Você não precisa de uma licença ou assinatura para começar a usar o NetApp Console e só incorrerá em cobranças quando precisar implantar agentes do Console na sua nuvem para garantir a conectividade com seus sistemas de armazenamento ou serviços de dados do NetApp . No entanto, alguns serviços de dados da NetApp acessíveis pelo Console são licenciados ou baseados em assinatura.
+
+Saiba mais sobre o https://docs.netapp.com/us-en/console-setup-admin/concept-overview.html["Console NetApp"] .
+
+
+
+== Características
+
+* Gerenciar volumes NFS e CIFS
+* Acesse o ONTAP System Manager para qualquer cluster gerenciado por meio do Console
+* Obtenha observabilidade de saúde e desempenho com análise e controle
+* Use serviços de dados para replicar, fazer backup, digitalizar, classificar e hierarquizar dados
+* Visualizar informações sobre o status do contrato de hardware e software no Console
+
+
+
+
+== Custo
+
+Um custo pode estar associado, mas depende do seguinte:
+
+* Onde você implanta um agente do Console para descobrir e gerenciar seus clusters.
++
+Você pode instalar um agente do Console na nuvem ou em suas instalações.  A instalação de um agente do Console na nuvem incorre em custos.
+
+* Se você usa serviços de dados da NetApp , como NetApp Backup and Recovery, NetApp Ransomware Resilience e assim por diante.
+

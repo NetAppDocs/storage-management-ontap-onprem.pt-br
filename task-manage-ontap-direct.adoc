@@ -1,0 +1,55 @@
+---
+sidebar: sidebar 
+permalink: task-manage-ontap-direct.html 
+keywords: direct discovery, direct, system manager, local, local discovery, 
+summary: Se você descobriu seu cluster ONTAP local diretamente, sem usar um NetApp Console Agent, poderá abrir o sistema no NetApp Console para gerenciar o cluster usando o ONTAP System Manager. 
+---
+= Gerenciar clusters que foram descobertos diretamente no NetApp Console
+:hardbreaks:
+:allow-uri-read: 
+:nofooter: 
+:icons: font
+:linkattrs: 
+:imagesdir: ./media/
+
+
+[role="lead"]
+Se você descobriu seu cluster ONTAP local diretamente, sem usar um agente do Console, poderá abrir o sistema no Console para gerenciar o cluster e acessar o ONTAP System Manager.
+
+.Função de console necessária:
+Administrador de armazenamento ou especialista em integridade do sistema.link:https://docs.netapp.com/us-en/console-setup-admin/reference-iam-predefined-roles.html["Saiba mais sobre as funções de acesso do Console."^]
+
+.Antes de começar
+O computador que você está usando para acessar o Console deve ter uma conexão de rede com o cluster ONTAP local, semelhante a como você forneceria conexões com outros recursos em sua rede privada.
+
+.Limitações
+Alguns recursos do Gerenciador de Sistema não são suportados pelo Console.
+
+link:reference-limitations.html["Revise a lista de limitações"] .
+
+.Passos
+. Na página *Sistemas*, selecione o sistema ONTAP local.
++
+O ícone do sistema identifica clusters que foram descobertos diretamente:
+
++
+image:screenshot-direct-discovery-we.png["Uma captura de tela do ícone do sistema que aparece na página Sistema"]
+
+. Se solicitado, insira suas credenciais do ONTAP .
++
+O sistema solicita que você faça login com suas credenciais do ONTAP sempre que você o abre, a menos que você salve as credenciais. Você tem a opção de salvar as credenciais para não precisar digitá-las sempre. Você pode gerenciar essas credenciais na página Credenciais do Usuário.  Em alguns casos, o administrador do Console (com a função de administrador da organização) pode ter desabilitado essa opção e exigir que você insira suas credenciais todas as vezes.
+
++
+image:screenshot-credentials.png["Uma captura de tela que mostra o prompt para inserir o nome de usuário e a senha para um cluster ONTAP ."]
+
+. Use o Gerenciador do Sistema para gerenciar o ONTAP.
++
+Se precisar de ajuda para usar o System Manager com o ONTAP, você pode consultar https://docs.netapp.com/us-en/ontap/index.html["Documentação do ONTAP"^] para obter instruções passo a passo.  Os links a seguir fornecem orientações adicionais:
+
++
+** https://docs.netapp.com/us-en/ontap/volume-admin-overview-concept.html["Gerenciamento de volume e LUN"^]
+** https://docs.netapp.com/us-en/ontap/network-manage-overview-concept.html["Gerenciamento de rede"^]
+** https://docs.netapp.com/us-en/ontap/concept_dp_overview.html["Proteção de dados"^]
+
+
+

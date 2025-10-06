@@ -17,7 +17,7 @@ summary: Descubra clusters ONTAP locais no NetApp Console para que você possa c
 Descubra clusters ONTAP locais no NetApp Console para que você possa começar a gerenciar volumes e executar gerenciamento avançado usando o ONTAP System Manager, diretamente do Console.
 
 .Função de console necessária:
-Administrador de armazenamento ou especialista em integridade do sistema.link:https://docs.netapp.com/us-en/console-setup-admin/reference-iam-predefined-roles.html["Saiba mais sobre as funções de acesso do NetApp Console."^]
+Administrador de armazenamento ou especialista em integridade do sistema.link:https://docs.netapp.com/us-en/console-setup-admin/reference-iam-predefined-roles.html["Saiba mais sobre as funções de acesso do NetApp Console ."^]
 
 
 
@@ -47,7 +47,7 @@ Ao acessar o System Manager em um cluster ONTAP local executando 9.12.1 ou poste
 
 Depois de descobertos, seus clusters ficam disponíveis na página *Sistemas* no Console.
 
-Se você decidir adicionar um agente do Console ao seu NetApp Console, precisará adicionar novamente seu cluster local na página *Sistemas não descobertos*.  Isso permite o gerenciamento nativo do Console e o acesso aos serviços de dados da NetApp .  Você deve então remover o outro sistema.
+Se você decidir adicionar um agente do Console ao seu NetApp Console, será necessário adicionar novamente o cluster local na página *Sistemas não descobertos*.  Isso permite o gerenciamento nativo do Console e o acesso aos serviços de dados da NetApp .  Você deve então remover o outro sistema.
 
 
 
@@ -91,7 +91,7 @@ Requisitos para descoberta direta::
 +
 --
 * O cluster local deve estar executando o ONTAP 9.12.1 ou posterior.
-* O cluster deve ter conectividade de entrada e saída com o serviço NetApp Console:
+* O cluster deve ter conectividade de entrada e saída com o serviço NetApp Console :
 +
 \ https://cloudmanager.cloud.netapp.com/ontap-service/check-service-connection
 
@@ -108,7 +108,7 @@ Requisitos para descoberta direta::
 Descubra seus clusters ONTAP locais no Console de uma das duas maneiras:
 
 * Em *Armazenamento > Gerenciamento > Sistemas*, selecione *Adicionar +* e adicione manualmente detalhes sobre o cluster ONTAP local.
-* Em *Armazenamento > Gerenciamento > Sistemas detectáveis*, selecione um cluster que o Console pré-descobriu com base nos clusters ONTAP associados ao endereço de e-mail para seu login no NetApp Console.
+* Em *Armazenamento > Gerenciamento > Sistemas detectáveis*, selecione um cluster que o Console pré-descobriu com base nos clusters ONTAP associados ao endereço de e-mail para seu login no NetApp Console .
 
 
 Quando você inicia o processo de descoberta, o Console descobre um cluster da seguinte maneira:
@@ -131,7 +131,7 @@ Descubra um cluster ONTAP local no Console inserindo o endereço IP de gerenciam
 . Na página _Descobrir_, insira o endereço IP de gerenciamento do cluster e a senha da conta de usuário administrador.
 . Se você estiver descobrindo o cluster diretamente (sem um Agente de Console), selecione *Salvar as credenciais*.
 +
-Se você selecionar esta opção, não precisará inserir novamente as credenciais sempre que acessar o sistema pelo Console.  Essas credenciais estão associadas ao seu próprio login de usuário do NetApp Console.  Eles não são salvos para uso por mais ninguém na organização do NetApp Console.
+Se você selecionar esta opção, não precisará inserir novamente as credenciais sempre que acessar o sistema pelo Console.  Essas credenciais estão associadas ao seu próprio login de usuário do NetApp Console .  Eles não são salvos para uso por mais ninguém na organização do NetApp Console .
 
 . Selecione *Descobrir*.
 +
@@ -140,7 +140,7 @@ Se você não tiver um agente do Console e o endereço IP não estiver acessíve
 
 
 .Resultado
-O Console adiciona o cluster descoberto como um sistema na página *Sistemas*. Agora você pode começar a gerenciar o cluster.
+O Console adiciona o cluster descoberto como um sistema na página *Sistemas*.  Agora você pode começar a gerenciar o cluster.
 
 * link:task-manage-ontap-direct.html["Aprenda a gerenciar clusters descobertos diretamente"]
 * link:task-manage-ontap-connector.html["Aprenda a gerenciar clusters descobertos com um agente do Console"]
@@ -149,30 +149,30 @@ O Console adiciona o cluster descoberto como um sistema na página *Sistemas*. A
 --
 .Adicionar um cluster pré-descoberto
 --
-O Console descobre clusters ONTAP vinculados ao seu e-mail de login e os exibe como clusters não descobertos na página *Sistemas detectáveis*.  Você pode visualizar a lista de clusters não descobertos e adicioná-los um de cada vez.
+O Console descobre clusters ONTAP vinculados ao seu e-mail de login e os exibe como clusters não descobertos na página * Discoverable systems ​​*.  Você pode visualizar a lista de clusters não descobertos e adicioná-los um de cada vez.
 
 .Sobre esta tarefa
-Observe o seguinte sobre os clusters ONTAP locais que aparecem na página *Sistemas detectáveis*:
+Observe o seguinte sobre os clusters ONTAP locais que aparecem na página * Discoverable systems ​​*:
 
 * O endereço de e-mail que você usa para fazer login no Console deve estar associado a uma conta registrada de nível completo do NetApp Support Site (NSS).
 +
-** Se você efetuar login no Console com sua conta NSS e navegar até a página *Sistemas detectáveis*, o Console usará essa conta NSS para encontrar os clusters associados à conta.
-** Se você efetuar login no Console com uma conta local ou uma conexão federada e navegar até a página *Sistemas detectáveis*, o Console solicitará que você verifique seu e-mail.  Se esse endereço de e-mail estiver associado a uma conta NSS, o Console usará essas informações para encontrar os clusters associados à conta.
+** Se você efetuar login no Console com sua conta NSS e navegar até a página * Discoverable systems ​​*, o Console usará essa conta NSS para encontrar os clusters associados à conta.
+** Se você efetuar login no Console com uma conta local ou uma conexão federada e navegar até a página * Discoverable systems ​​*, o Console solicitará que você verifique seu e-mail.  Se esse endereço de e-mail estiver associado a uma conta NSS, o Console usará essas informações para encontrar os clusters associados à conta.
 
 
 * O Console mostra apenas os clusters ONTAP que enviaram com sucesso mensagens de AutoSupport para a NetApp.
-* Para atualizar a lista de inventário, saia da página *Sistemas detectáveis*, aguarde 5 minutos e volte a ela.
+* Para atualizar a lista de inventário, saia da página * Discoverable systems ​​*, aguarde 5 minutos e volte a ela.
 
 
 .Passos
 . No menu de navegação, selecione *Armazenamento > Gerenciamento*.
-. Na página *Sistemas detectáveis*, selecione *Descobrir* para o ONTAP local.
+. Na página * Discoverable systems ​​*, selecione *Descobrir* para o ONTAP local.
 +
-image:screenshot-my-estate-ontap.png["Uma captura de tela da página de sistemas detectáveis ​​que mostra 12 clusters ONTAP locais não descobertos."]
+image:screenshot-my-estate-ontap.png["Uma captura de tela da página de Discoverable systems ​​que mostra 12 clusters ONTAP locais não descobertos."]
 
 . Selecione um cluster e depois selecione *Descobrir*.
 +
-image:screenshot-my-estate-ontap-discover.png["Uma captura de tela da página de sistemas detectáveis ​​que mostra 12 clusters ONTAP locais não descobertos."]
+image:screenshot-my-estate-ontap-discover.png["Uma captura de tela da página de Discoverable systems ​​que mostra 12 clusters ONTAP locais não descobertos."]
 
 . Digite a senha da conta de usuário administrador.
 . Selecione *Descobrir*.

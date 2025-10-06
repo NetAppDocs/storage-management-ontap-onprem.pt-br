@@ -2,7 +2,7 @@
 sidebar: sidebar 
 permalink: concept-onprem-ontap.html 
 keywords: ontap, cluster, discover, manage, discovering, fas, aff, discover onprem, discover aff cluster, discover cluster, add cluster, active iq, digital wallet, subscriptios, licenses, bluexp 
-summary: Você pode gerenciar os clusters ONTAP em execução nos controladores AFF/ FAS e o ONTAP Select no NetApp Console.  Adicionar sistemas ONTAP locais ao NetApp Console permite que você gerencie todos os seus ativos de armazenamento e dados a partir de uma única interface. 
+summary: Você pode gerenciar os clusters ONTAP em execução nos controladores AFF/ FAS e no ONTAP Select no NetApp Console.  Adicionar sistemas ONTAP locais ao NetApp Console permite que você gerencie todos os seus ativos de armazenamento e dados a partir de uma única interface. 
 ---
 = Saiba mais sobre o gerenciamento de cluster ONTAP local no NetApp Console
 :hardbreaks:
@@ -14,17 +14,17 @@ summary: Você pode gerenciar os clusters ONTAP em execução nos controladores 
 
 
 [role="lead"]
-Você pode gerenciar os clusters ONTAP em execução nos controladores AFF/ FAS e o ONTAP Select no NetApp Console.  Adicionar sistemas ONTAP locais ao Console permite que você gerencie centralmente todos os seus ativos de armazenamento e dados.
+Você pode gerenciar os clusters ONTAP em execução nos controladores AFF/ FAS e no ONTAP Select no NetApp Console.  Adicionar sistemas ONTAP locais ao Console permite que você gerencie centralmente todos os seus ativos de armazenamento e dados.
 
 
 
-== Console NetApp
+== NetApp Console
 
 O NetApp Console fornece gerenciamento centralizado de serviços de armazenamento e dados da NetApp em ambientes locais e na nuvem em nível empresarial. O Console é necessário para acessar e usar os serviços de dados do NetApp . Como uma interface de gerenciamento, ele permite que você gerencie muitos recursos de armazenamento a partir de uma única interface. Os administradores do console podem controlar o acesso ao armazenamento e aos serviços de todos os sistemas da empresa.
 
 Você não precisa de uma licença ou assinatura para começar a usar o NetApp Console e só incorrerá em cobranças quando precisar implantar agentes do Console na sua nuvem para garantir a conectividade com seus sistemas de armazenamento ou serviços de dados do NetApp . No entanto, alguns serviços de dados da NetApp acessíveis pelo Console são licenciados ou baseados em assinatura.
 
-Saiba mais sobre o https://docs.netapp.com/us-en/console-setup-admin/concept-overview.html["Console NetApp"] .
+Saiba mais sobre o https://docs.netapp.com/us-en/console-setup-admin/concept-overview.html["NetApp Console"] .
 
 
 

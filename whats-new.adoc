@@ -24,7 +24,7 @@ Saiba o que há de novo no gerenciamento de cluster ONTAP local no NetApp Consol
 
 === BlueXP agora é NetApp Console
 
-O NetApp Console, criado com base na base aprimorada e reestruturada do BlueXP , fornece gerenciamento centralizado do armazenamento NetApp e do NetApp Data Services em ambientes locais e na nuvem em nível empresarial, fornecendo insights em tempo real, fluxos de trabalho mais rápidos e administração simplificada, de forma altamente segura e compatível.
+O NetApp Console, criado com base na base aprimorada e reestruturada do BlueXP , fornece gerenciamento centralizado do armazenamento NetApp e do NetApp Data Services em ambientes locais e na nuvem em nível empresarial, fornecendo insights em tempo real, fluxos de trabalho mais rápidos e administração simplificada, que é altamente segura e compatível.
 
 Para obter detalhes sobre o que mudou, consulte olink:https://docs.netapp.com/us-en/console-relnotes/index.html["Notas de versão do NetApp Console"] .
 
@@ -82,7 +82,7 @@ Não é mais possível criar um volume a partir de um modelo.  Esta ação foi a
 
 
 
-== 30 Julho 2023
+== 30 de julho de 2023
 
 
 
@@ -96,7 +96,7 @@ Se você estiver gerenciando um cluster com um conector, agora poderá criar vol
 
 
 
-== 2 Julho 2023
+== 2 de julho de 2023
 
 
 
@@ -213,7 +213,7 @@ image:https://raw.githubusercontent.com/NetAppDocs/storage-management-ontap-onpr
 
 Se precisar executar o gerenciamento avançado de um cluster ONTAP local, você poderá fazer isso usando o ONTAP System Manager, que é uma interface de gerenciamento fornecida com um sistema ONTAP .  Incluímos a interface do System Manager diretamente dentro do Cloud Manager para que você não precise sair do Cloud Manager para gerenciamento avançado.
 
-Esta Visualização Avançada está disponível como uma Visualização prévia com clusters ONTAP locais executando 9.10.0 ou posterior. Planejamos refinar essa experiência e adicionar melhorias em versões futuras. Envie-nos seu feedback usando o chat do produto.
+Esta Visualização Avançada está disponível como uma Visualização com clusters ONTAP locais executando 9.10.0 ou posterior.  Planejamos refinar essa experiência e adicionar melhorias em versões futuras.  Envie-nos seu feedback usando o chat do produto.
 
 * link:task-manage-ontap-direct.html["Aprenda a gerenciar clusters descobertos diretamente"]
 * link:task-manage-ontap-connector.html["Aprenda a gerenciar clusters descobertos com um conector"]
@@ -227,7 +227,7 @@ Esta Visualização Avançada está disponível como uma Visualização prévia 
 
 === Uma aba "On-Premises ONTAP" está disponível na Carteira Digital
 
-Agora você pode visualizar um inventário dos seus clusters ONTAP locais, juntamente com as datas de expiração dos contratos de hardware e serviço. Detalhes adicionais sobre os clusters também estão disponíveis.
+Agora você pode visualizar um inventário dos seus clusters ONTAP locais, juntamente com as datas de expiração dos contratos de hardware e serviço.  Detalhes adicionais sobre os clusters também estão disponíveis.
 
 https://docs.netapp.com/us-en/storage-management-ontap-onprem/task-view-cluster-info.html["Aprenda a visualizar essas informações importantes do cluster local"] . Você precisará ter uma conta do NetApp Support Site (NSS) para os clusters, e as credenciais do NSS precisarão ser anexadas à sua conta do Cloud Manager.
 

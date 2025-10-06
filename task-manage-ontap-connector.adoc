@@ -16,7 +16,7 @@ summary: Se você descobriu um cluster ONTAP local usando um Agente de Console, 
 [role="lead"]
 Se você descobriu um cluster ONTAP local usando um agente do Console, pode criar volumes diretamente do NetApp Console, acessar o ONTAP System Manager (diretamente do Console) para gerenciamento avançado e habilitar os serviços de dados do NetApp .
 
-.Função necessária do NetApp Console:
+.Função necessária do NetApp Console :
 Administrador de armazenamento ou especialista em integridade do sistema.link:https://docs.netapp.com/us-en/console-setup-admin/reference-iam-predefined-roles.html["Saiba mais sobre as funções de acesso do Console."^]
 
 Na página *Sistemas*, o ícone do sistema para um cluster que você descobriu com um agente do Console é semelhante ao seguinte:
@@ -187,7 +187,7 @@ https://docs.netapp.com/us-en/bluexp-backup-recovery/concept-backup-to-cloud.htm
 Digitalize, mapeie e classifique seus dados:: Analise seus clusters corporativos locais para mapear e classificar dados e identificar informações privadas.  Isso pode ajudar a reduzir seus riscos de segurança e conformidade, diminuir custos de armazenamento e auxiliar em seus projetos de migração de dados.
 +
 --
-https://docs.netapp.com/us-en/bluexp-classification/concept-cloud-compliance.html["Documentação de classificação de dados da NetApp"^]
+https://docs.netapp.com/us-en/bluexp-classification/concept-cloud-compliance.html["Documentação de NetApp Data Classification"^]
 
 --
 Dados em camadas para a nuvem:: Estenda seu data center para a nuvem hierarquizando automaticamente dados inativos de clusters ONTAP para armazenamento de objetos.

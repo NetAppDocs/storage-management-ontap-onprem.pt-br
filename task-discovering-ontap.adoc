@@ -1,7 +1,7 @@
 ---
 sidebar: sidebar 
 permalink: task-discovering-ontap.html 
-keywords: ontap, cluster, discover, manage, discovering, fas, aff, discover onprem, discover aff cluster, discover cluster, add cluster, active iq, roles, dubscriptions, licenses, digital advisor 
+keywords: ontap, cluster, discover, manage, discovering, fas, aff, discover onprem, discover aff cluster, discover cluster, add cluster, active iq, roles, subscriptions, licenses, digital advisor 
 summary: Descubra clusters ONTAP locais no NetApp Console para que você possa começar a gerenciar volumes e executar gerenciamento avançado usando o ONTAP System Manager, que está disponível no Console. 
 ---
 = Descubra clusters ONTAP locais no NetApp Console
@@ -25,7 +25,7 @@ Administrador de armazenamento ou especialista em integridade do sistema.link:ht
 
 Você pode adicionar clusters ONTAP locais ao Console de duas maneiras.  A maneira que você escolher depende se você tem ou não um agente do Console instalado em sua organização:
 
-Descoberta e gerenciamento usando um agente de console:: Esta opção permite que você gerencie clusters executando o ONTAP 8.3 e posteriores usando os seguintes recursos:
+Descoberta e gerenciamento usando um agente de console:: Esta opção permite gerenciar clusters que executam o ONTAP usando os seguintes recursos:
 +
 --
 * Fornece operações básicas de volume nativamente por meio do NetApp Console
@@ -135,7 +135,7 @@ Se você selecionar esta opção, não precisará inserir novamente as credencia
 
 . Selecione *Descobrir*.
 +
-Se você não tiver um agente do Console e o endereço IP não estiver acessível no Console, você será solicitado a criar um agente do Console.  Entre em contato com o administrador do Console para criar um agente do Console, caso você não tenha um.
+Se você não tiver um agente de console e o endereço IP não for acessível a partir do console, será solicitado que você crie um agente de console. Entre em contato com o administrador do Console para criar um agente do Console, caso você não tenha um.
 
 
 

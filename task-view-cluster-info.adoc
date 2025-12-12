@@ -2,7 +2,7 @@
 sidebar: sidebar 
 permalink: task-view-cluster-info.html 
 keywords: software contract, hardware contract, contracts, expiration date, expired, software contract 
-summary: A carteira digital permite que você visualize detalhes do contrato para cada um dos seus clusters ONTAP locais.  Se você ainda não descobriu um cluster, também pode fazer isso na carteira digital. 
+summary: Você pode visualizar os detalhes do contrato para cada um dos seus clusters ONTAP locais na página *Assinaturas e licenças*. 
 ---
 = Ver informações do cluster e detalhes do contrato
 :hardbreaks:
@@ -14,9 +14,18 @@ summary: A carteira digital permite que você visualize detalhes do contrato par
 
 
 [role="lead"]
-Você pode visualizar detalhes do contrato para cada um dos seus clusters ONTAP locais no NetApp Console. Se você ainda não descobriu um cluster, também pode fazer isso na página *Assinaturas e licenças*.
+Você pode visualizar informações sobre capacidade e licenciamento diretamente no NetApp Console.
 
-.Função de console necessária:
-Administrador de armazenamento ou visualizador de armazenamento.link:https://docs.netapp.com/us-en/console-setup-admin/reference-iam-predefined-roles.html["Saiba mais sobre as funções de acesso do NetApp Console ."^]
+
+
+== Veja as informações de capacidade
+
+Ao selecionar um cluster ONTAP local na página *Sistemas*, a página *Detalhes do sistema* exibe informações sobre a capacidade do cluster, incluindo capacidade total, capacidade utilizada e capacidade disponível.
+
+
+
+== Veja os detalhes da licença e do contrato.
+
+Você pode visualizar os detalhes do contrato para cada um dos seus clusters ONTAP locais na página *Assinaturas e licenças*.
 
 https://docs.netapp.com/us-en/bluexp-digital-wallet/task-manage-on-prem-clusters.html["Saiba mais sobre o gerenciamento de licenças para clusters ONTAP locais no Console"^]

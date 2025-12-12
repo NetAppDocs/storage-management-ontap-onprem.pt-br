@@ -30,11 +30,12 @@ link:reference-limitations.html["Revise a lista de limitações"] .
 .Passos
 . Na página *Sistemas*, selecione o sistema ONTAP local.
 +
-O ícone do sistema identifica clusters que foram descobertos diretamente:
+A palavra "direto" identifica agrupamentos que foram descobertos diretamente:
 
 +
 image:screenshot-direct-discovery-we.png["Uma captura de tela do ícone do sistema que aparece na página Sistema"]
 
+. Na página *Detalhes do sistema*, selecione *Inserir sistema*.
 . Se solicitado, insira suas credenciais do ONTAP .
 +
 O sistema solicita que você faça login com suas credenciais do ONTAP sempre que você o abre, a menos que você salve as credenciais. Você tem a opção de salvar as credenciais para não precisar digitá-las sempre. Você pode gerenciar essas credenciais na página Credenciais do Usuário.  Em alguns casos, o administrador do Console (com a função de administrador da organização) pode ter desabilitado essa opção e exigir que você insira suas credenciais todas as vezes.

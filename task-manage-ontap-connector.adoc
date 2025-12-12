@@ -149,10 +149,7 @@ Abra o Gerenciador do Sistema para o sistema.
 . No painel direito, em *Serviços*, encontre *Gerenciador do Sistema* e selecione *Abrir*.
 . Se você vir a mensagem de confirmação, leia-a e selecione *Fechar*.
 . Use o Gerenciador do Sistema para gerenciar o ONTAP.
-. Se necessário, selecione *Alternar para visualização padrão* para retornar ao gerenciamento padrão por meio do Console.
-+
-image:screenshot-standard-view.png["Uma captura de tela de um sistema ONTAP local que mostra a opção Alternar para a visualização padrão."]
-
+. Se necessário, selecione *Voltar* para retornar ao gerenciamento padrão através do Console.
 
 
 

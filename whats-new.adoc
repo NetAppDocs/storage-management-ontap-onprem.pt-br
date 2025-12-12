@@ -18,6 +18,12 @@ Saiba o que há de novo no gerenciamento de cluster ONTAP local no NetApp Consol
 
 
 
+== 08 de dezembro de 2025
+
+Diretiva não resolvida em <stdin> - include::_whatsnew/2025-12-08.adoc[]
+
+
+
 == 06 de outubro de 2025
 
 

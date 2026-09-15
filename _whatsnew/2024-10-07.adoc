@@ -4,6 +4,7 @@
 
 
 
+[[support-for-asa-r2-systems]]
 === Suporte para sistemas ASA r2
 
 Agora você pode descobrir sistemas NetApp ASA r2 no BlueXP ao usar o BlueXP no modo padrão ou no modo restrito.  Depois de descobrir um sistema NetApp ASA r2 e abrir o ambiente de trabalho, você será levado diretamente ao Gerenciador do Sistema.

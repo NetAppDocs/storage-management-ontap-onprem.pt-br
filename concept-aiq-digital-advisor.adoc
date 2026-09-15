@@ -18,6 +18,7 @@ O NetApp Digital Advisor permite que você otimize as operações, a segurança 
 
 
 
+[[features]]
 == Características
 
 Você pode visualizar o status geral do seu sistema de armazenamento, informações de alto nível sobre o funcionamento do sistema, inventário, planejamento, atualizações e insights valiosos em nível de lista de observação usando o Digital Advisor.
@@ -32,12 +33,14 @@ Você pode visualizar o status geral do seu sistema de armazenamento, informaç�
 
 
 
+[[supported-ontap-systems]]
 == Sistemas ONTAP suportados
 
 O Digital Advisor fornece informações para todos os sistemas ONTAP locais e sistemas Cloud Volumes ONTAP associados à sua conta NetApp Support Site (NSS).
 
 
 
+[[more-information]]
 == Mais informações
 
 https://docs.netapp.com/us-en/active-iq/digital-advisor-integration-with-bluexp.html["Documentação do Digital Advisor"^]

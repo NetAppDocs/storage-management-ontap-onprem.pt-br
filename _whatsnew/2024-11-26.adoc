@@ -4,6 +4,7 @@
 
 
 
+[[support-for-asa-r2-systems-with-private-mode]]
 === Suporte para sistemas ASA r2 com modo privado
 
 Agora você pode descobrir sistemas NetApp ASA r2 ao usar o BlueXP no modo privado.  Este suporte está disponível a partir da versão 3.9.46 do modo privado do BlueXP.

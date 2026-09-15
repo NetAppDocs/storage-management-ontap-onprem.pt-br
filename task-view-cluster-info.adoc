@@ -18,12 +18,14 @@ Você pode visualizar informações sobre capacidade e licenciamento diretamente
 
 
 
+[[view-capacity-information]]
 == Veja as informações de capacidade
 
 Ao selecionar um cluster ONTAP local na página *Sistemas*, a página *Detalhes do sistema* exibe informações sobre a capacidade do cluster, incluindo capacidade total, capacidade utilizada e capacidade disponível.
 
 
 
+[[view-license-and-contract-details]]
 == Veja os detalhes da licença e do contrato.
 
 Você pode visualizar os detalhes do contrato para cada um dos seus clusters ONTAP locais na página *Assinaturas e licenças*.

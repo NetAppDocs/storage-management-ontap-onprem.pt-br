@@ -4,6 +4,7 @@
 
 
 
+[[usability-enhancements-when-viewing-ontap-systems-from-netapp-console-standard-mode-only]]
 === Melhorias na usabilidade ao visualizar sistemas ONTAP a partir do NetApp Console (somente no modo padrão)
 
 A página *Sistemas* no NetApp Console foi aprimorada para maior clareza e usabilidade no gerenciamento de volumes e clusters.  Essas atualizações alinham a experiência mais estreitamente com o System Manager para versões mais recentes do ONTAP e simplificam a navegação.

@@ -4,6 +4,7 @@
 
 
 
+[[create-flexgroup-volumes]]
 === Criar volumes FlexGroup
 
 Se você estiver gerenciando um cluster com um conector, agora poderá criar volumes FlexGroup usando a API BlueXP .

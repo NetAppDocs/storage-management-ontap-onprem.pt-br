@@ -27,6 +27,7 @@ Se você descobrir um sistema diretamente, o ícone do sistema mostrará a palav
 
 
 
+[[create-flexvol-volumes-from-the-netapp-console]]
 == Crie volumes FlexVol a partir do NetApp Console
 
 Depois de adicionar seu cluster ONTAP local ao Console usando um agente do Console, você pode provisionar e gerenciar volumes FlexVol diretamente do Console.
@@ -80,6 +81,7 @@ A lista a seguir descreve campos para os quais você pode precisar de orientaç�
 
 
 
+[[create-flexgroup-volumes-with-the-netapp-console-api]]
 == Crie volumes FlexGroup com a API do NetApp Console
 
 Você pode usar a API do NetApp Console para criar volumes FlexGroup .  Um volume FlexGroup é um volume escalável que fornece alto desempenho junto com distribuição automática de carga.
@@ -90,12 +92,14 @@ Você pode usar a API do NetApp Console para criar volumes FlexGroup .  Um volum
 
 
 
+[[access-ontap-system-manager-from-netapp-console]]
 == Acesse o ONTAP System Manager pelo NetApp Console
 
 Você pode acessar a interface do ONTAP System Manager diretamente no Console.
 
 
 
+[[features]]
 === Características
 
 Ao acessar o ONTAP System Manager pelo Console, você tem acesso a recursos de gerenciamento adicionais:
@@ -124,6 +128,7 @@ Configure grupos de iniciadores SAN e clientes NFS.
 
 
 
+[[supported-configurations]]
 === Configurações suportadas
 
 O gerenciamento avançado por meio do System Manager é compatível com clusters ONTAP locais executando 9.10.0 ou posterior.
@@ -132,6 +137,7 @@ A integração do System Manager não é suportada em regiões GovCloud ou em re
 
 
 
+[[limitations]]
 === Limitações
 
 Alguns recursos do System Manager não são suportados com clusters ONTAP locais ao acessar o ONTAP System Manager por meio do Console.
@@ -140,6 +146,7 @@ link:reference-limitations.html["Revise a lista de limitações"] .
 
 
 
+[[access-ontap-system-manager-from-netapp-console]]
 === Acesse o ONTAP System Manager pelo NetApp Console
 
 Abra o Gerenciador do Sistema para o sistema.
@@ -154,6 +161,7 @@ Abra o Gerenciador do Sistema para o sistema.
 
 
 
+[[get-help-with-system-manager]]
 === Obtenha ajuda com o System Manager
 
 Se precisar de ajuda para usar o System Manager com o ONTAP, você pode consultar https://docs.netapp.com/us-en/ontap/index.html["Documentação do ONTAP"^] para obter instruções passo a passo.  Aqui estão alguns links que podem ajudar:
@@ -165,6 +173,7 @@ Se precisar de ajuda para usar o System Manager com o ONTAP, você pode consulta
 
 
 
+[[enable-netapp-data-services]]
 == Habilitar serviços de dados NetApp
 
 Habilite os serviços de dados da NetApp em seus sistemas para replicar dados, fazer backup de dados, classificar dados em camadas e muito mais.

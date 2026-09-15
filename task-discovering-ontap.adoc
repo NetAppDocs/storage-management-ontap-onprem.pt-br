@@ -21,6 +21,7 @@ Administrador de armazenamento ou especialista em integridade do sistema.link:ht
 
 
 
+[[step-1-review-discovery-and-management-options]]
 == Etapa 1: Revise as opções de descoberta e gerenciamento
 
 Você pode adicionar clusters ONTAP locais ao Console de duas maneiras.  A maneira que você escolher depende se você tem ou não um agente do Console instalado em sua organização:
@@ -51,6 +52,7 @@ Se você decidir adicionar um agente do Console ao seu NetApp Console, será nec
 
 
 
+[[step-2-set-up-your-environment]]
 == Etapa 2: configure seu ambiente
 
 Antes de descobrir seus clusters ONTAP locais, certifique-se de ter atendido aos seguintes requisitos.
@@ -103,6 +105,7 @@ Requisitos para descoberta direta::
 
 
 
+[[step-3-discover-a-cluster]]
 == Etapa 3: Descobrir um cluster
 
 Descubra seus clusters ONTAP locais no Console de uma das duas maneiras:

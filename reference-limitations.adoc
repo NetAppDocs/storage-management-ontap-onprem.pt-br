@@ -18,6 +18,7 @@ Limitações conhecidas identificam plataformas, dispositivos ou funções que n
 
 
 
+[[limitations-related-to-asa-r2-systems]]
 == Limitações relacionadas aos sistemas ASA r2
 
 Após descobrir um sistema NetApp ASA r2, você será direcionado ao Gerenciador do Sistema.
@@ -28,12 +29,14 @@ https://docs.netapp.com/us-en/asa-r2/index.html["Saiba mais sobre os sistemas AS
 
 
 
+[[unsupported-clusters]]
 == Clusters não suportados
 
 Clusters ONTAP locais configurados com autenticação SAML não são suportados pelo Console.
 
 
 
+[[system-manager-limitations]]
 == Limitações do Gerenciador de Sistemas
 
 Os seguintes recursos do System Manager não são suportados pelo Console:

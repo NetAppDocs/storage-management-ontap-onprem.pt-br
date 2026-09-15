@@ -18,6 +18,7 @@ Você pode gerenciar os clusters ONTAP em execução nos controladores AFF/ FAS 
 
 
 
+[[netapp-console]]
 == NetApp Console
 
 O NetApp Console fornece gerenciamento centralizado de serviços de armazenamento e dados da NetApp em ambientes locais e na nuvem em nível empresarial. O Console é necessário para acessar e usar os serviços de dados do NetApp . Como uma interface de gerenciamento, ele permite que você gerencie muitos recursos de armazenamento a partir de uma única interface. Os administradores do console podem controlar o acesso ao armazenamento e aos serviços de todos os sistemas da empresa.
@@ -28,6 +29,7 @@ Saiba mais sobre o https://docs.netapp.com/us-en/console-setup-admin/concept-ove
 
 
 
+[[features]]
 == Características
 
 * Gerenciar volumes NFS e CIFS
@@ -39,6 +41,7 @@ Saiba mais sobre o https://docs.netapp.com/us-en/console-setup-admin/concept-ove
 
 
 
+[[cost]]
 == Custo
 
 Um custo pode estar associado, mas depende do seguinte:

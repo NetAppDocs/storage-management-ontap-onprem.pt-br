@@ -2,7 +2,7 @@
 sidebar: sidebar 
 permalink: task-view-cluster-info.html 
 keywords: software contract, hardware contract, contracts, expiration date, expired, software contract 
-summary: Você pode visualizar os detalhes do contrato para cada um dos seus clusters ONTAP locais na página *Assinaturas e licenças*. 
+summary: Você pode visualizar os detalhes do contrato de cada um dos seus clusters locais do ONTAP na página Assinaturas e licenças. 
 ---
 = Ver informações do cluster e detalhes do contrato
 :hardbreaks:

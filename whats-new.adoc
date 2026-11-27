@@ -161,7 +161,7 @@ NOTE: Se você _não_ tiver um Conector, não poderá fazer atualizações a par
 
 Ao descobrir um cluster ONTAP local no console BlueXP , você verá uma única opção:
 
-image:https://raw.githubusercontent.com/NetAppDocs/storage-management-ontap-onprem/main/media/screenshot-discover-on-prem-ontap.png["Uma captura de tela que mostra a opção Discover on-premises ONTAP disponível ao criar um ambiente de trabalho"]
+image:screenshot-discover-on-prem-ontap.png["Uma captura de tela que mostra a opção Discover on-premises ONTAP disponível ao criar um ambiente de trabalho"]
 
 Anteriormente, havia fluxos separados para descoberta direta e para descoberta com um Conector.  Ambas as opções ainda estão disponíveis, mas mescladas em um único fluxo.
 
@@ -208,7 +208,7 @@ https://docs.netapp.com/us-en/storage-management-ontap-onprem/task-discovering-o
 
 Para clusters ONTAP locais descobertos por meio de um Conector, a exibição Padrão no BlueXP agora mostra os volumes FlexGroup que foram criados por meio do System Manager ou da CLI do ONTAP .  Você também pode gerenciar esses volumes clonando-os, editando suas configurações, excluindo-os e muito mais.
 
-image:https://raw.githubusercontent.com/NetAppDocs/storage-management-ontap-onprem/main/media/screenshot-flexgroup-volumes.png["Uma captura de tela que mostra um volume FlexGroup na página Volumes de um cluster ONTAP local."]
+image:screenshot-flexgroup-volumes.png["Uma captura de tela que mostra um volume FlexGroup na página Volumes de um cluster ONTAP local."]
 
 O BlueXP não suporta a criação de volumes FlexGroup .  Você precisará continuar usando o System Manager ou a CLI para criar volumes FlexGroup .
 
@@ -226,7 +226,7 @@ Introduzimos uma nova página Visão geral para fornecer detalhes importantes so
 
 Você também pode visualizar detalhes sobre a integração com outros serviços BlueXP que permitem a hierarquização de dados, replicação de dados e backups.
 
-image:https://raw.githubusercontent.com/NetAppDocs/storage-management-ontap-onprem/main/media/screenshot-overview.png["Uma captura de tela que mostra a página Visão geral de um cluster ONTAP local."]
+image:screenshot-overview.png["Uma captura de tela que mostra a página Visão geral de um cluster ONTAP local."]
 
 
 
@@ -235,7 +235,7 @@ image:https://raw.githubusercontent.com/NetAppDocs/storage-management-ontap-onpr
 
 Redesenhamos a página Volumes para fornecer um resumo dos volumes em um cluster.  O resumo mostra o número total de volumes, a quantidade de capacidade provisionada, capacidade usada e reservada e a quantidade de dados em camadas.
 
-image:https://raw.githubusercontent.com/NetAppDocs/storage-management-ontap-onprem/main/media/screenshot-volumes.png["Uma captura de tela que mostra a página Volumes de um cluster ONTAP local."]
+image:screenshot-volumes.png["Uma captura de tela que mostra a página Volumes de um cluster ONTAP local."]
 
 
 
